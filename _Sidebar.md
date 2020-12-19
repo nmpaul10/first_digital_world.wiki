@@ -1,1 +1,1 @@
-Graph Databases
+Graph Datastores
