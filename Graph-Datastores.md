@@ -8,3 +8,6 @@
 * [Apache Jena](https://jena.apache.org/documentation/shacl/)
 * [Eclipse RDF4J](https://rdf4j.org/documentation/programming/shacl/)
 * OpenLink Virtuoso?
+
+## Scratch Pad
+[Apache Jena TDB](https://jena.apache.org/documentation/tdb/)
