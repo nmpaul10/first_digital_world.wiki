@@ -1,8 +1,10 @@
-# Graph Datastore Ranking
+## Graph Datastore Ranking and Comparisons
 
-DB Engines [ranking](https://db-engines.com/en/ranking/graph+dbms) of graphs DBMS
+* DB Engines [ranking](https://db-engines.com/en/ranking/graph+dbms) of graphs DBMS
+* [Triplestore Comparison](https://en.wikipedia.org/wiki/Comparison_of_triplestores)
 
-# Triplestores Using SHACL
+## Triplestores Using SHACL
 * [Stardog](https://www.stardog.com/trainingscattopic/shacl/)
-* Jena
-* RDF4J
+* [Apache Jena](https://jena.apache.org/documentation/shacl/)
+* [Eclipse RDF4J](https://rdf4j.org/documentation/programming/shacl/)
+* OpenLink Virtuoso?
